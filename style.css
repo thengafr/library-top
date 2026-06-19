@@ -1,0 +1,82 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #121212;
+  color: #ffffff;
+  min-height: 100dvh;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+h1 {
+  margin-top: 5rem;
+  font-size: 5rem;
+}
+button {
+  padding: 5px 10px;
+  background-color: #6f4e37;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+dialog {
+  margin: auto;
+  padding: 10px;
+  border-radius: 10px;
+  width: 400px;
+}
+@media (max-width: 500px) {
+  h1 {
+    margin-top: 1rem;
+    font-size: 5rem;
+  }
+}
+.button-group {
+  text-align: end;
+}
+.form-group {
+  display: grid;
+  gap: 10px;
+}
+h2 {
+  text-align: center;
+}
+#book-form {
+  margin: 10px;
+  display: grid;
+  gap: 10px;
+}
+.form-group > input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #c9b79c;
+  background: #fffef8;
+  border-radius: 5px;
+}
+input[type="checkbox"] {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #c9b79c;
+  border-radius: 4px;
+  cursor: pointer;
+}
+input[type="checkbox"]:checked {
+  background-color: #6f4e37;
+  border-color: #6f4e37;
+}
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
