@@ -50,19 +50,14 @@
           <input type="checkbox" id="isRead" />
         </div>
         <div class="button-group">
-          <button
-            type="button"
-            id="cancel-button"
-            command="close"
-            commandfor="add-book"
-          >
+          <button type="button" onclick="cancelButton()" id="cancel-button">
             Cancel
           </button>
           <button type="submit" id="add-book-button">Add Book</button>
         </div>
       </form>
     </dialog>
-
+    <div class="library-container"></div>
     <script src="script.js"></script>
   </body>
 </html>
