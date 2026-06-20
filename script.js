@@ -74,7 +74,7 @@ libraryContainer.addEventListener("click", (e) => {
   }
   if (e.target.classList.contains("book-remove-button")) {
     const bookCard = e.target.closest(".book-card");
-    const bookCardID = bookCard.dataset.id;
+    const bookCardId = bookCard.dataset.id;
     const bookIndex = books.findIndex((book) => {
       return book.id === bookCardId;
     });
